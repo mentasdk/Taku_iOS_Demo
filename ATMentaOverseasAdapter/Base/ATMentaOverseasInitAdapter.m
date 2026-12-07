@@ -39,7 +39,7 @@
 }
 
 - (nullable NSString *)adapterVersion {
-    return @"7.01.05";
+    return @"7.01.06";
 }
 
 @end

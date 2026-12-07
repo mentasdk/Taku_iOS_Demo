@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
     s.name             = 'ATMentaOverseasAdapter'
-    s.version          = '7.01.05'
+    s.version          = '7.01.06'
     s.summary          = 'ATMentaOverseasAdapter.'
     s.description      = 'This is the ATMentaOverseasAdapter. Please proceed to https://www.mentamob.com for more information.'
     s.homepage         = 'https://www.mentamob.com/'
@@ -14,10 +14,10 @@ Pod::Spec.new do |s|
     s.source_files = 'ATMentaOverseasAdapter/**/*'
     s.swift_versions = ['5.0']
 
-    s.dependency 'MentaBaseGlobal', '~> 1.0.27'
-    s.dependency 'MentaMediationGlobal', '~> 1.0.27'
-    s.dependency 'MentaVlionGlobal', '~> 1.0.27'
-    s.dependency 'MentaVlionGlobalAdapter', '~> 1.0.27'
+    s.dependency 'MentaBaseGlobal', '~> 1.0.38'
+    s.dependency 'MentaMediationGlobal', '~> 1.0.38'
+    s.dependency 'MentaVlionGlobal', '~> 1.0.38'
+    s.dependency 'MentaVlionGlobalAdapter', '~> 1.0.38'
     s.dependency 'AnyThinkiOS'
     s.dependency 'AnyThinkMediationAdxSmartdigimktCNAdapter'
   
